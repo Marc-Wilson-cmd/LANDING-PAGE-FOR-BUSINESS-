@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brew | About Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brew: { primary: '#5b4b43', secondary: '#d6ba99', accent: '#c6b572', bg: '#e5e5e5' } } } } }
+    </script>
+</head>
+<body class="bg-brew-bg text-brew-primary font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-brew-primary text-brew-secondary p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="https://excess-amethyst-ws9ecllpbo.edgeone.app/Untitled%20design.png" alt="The Brew Logo" class="h-12 w-12 object-contain bg-white rounded-full p-1">
+                <span class="text-2xl font-bold tracking-wider text-brew-accent">The Brew</span>
+            </a>
+            <ul class="flex gap-6 font-semibold">
+                <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition border-b-2 border-brew-accent">About</a></li>
+                <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                <li><a href="faq.html" class="hover:text-white transition">FAQ</a></li>
+                <li><a href="game.html" class="hover:text-white transition">Play Game</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-12 flex-grow max-w-4xl">
+        <h1 class="text-4xl font-bold text-center mb-10 border-b-4 border-brew-accent inline-block pb-2">Our Story</h1>
+        
+        <img src="https://vast-azure-2d3205tfth.edgeone.app/Gemini_Generated_Image_vjmskbvjmskbvjms.png" alt="Shop Front Placeholder" class="w-full h-64 object-cover rounded-xl shadow-lg mb-8">
+
+        <div class="bg-white p-8 rounded-xl shadow-md mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-brew-primary">Where We Began</h2>
+            <p class="mb-4 leading-relaxed">The Brew started with a simple belief: coffee is more than just a morning routine; it's an experience that brings people together. Founded by a group of passionate coffee enthusiasts, our shop was built from the ground up to be a sanctuary for both the busy commuter and the lingering creative.</p>
+            <p class="leading-relaxed">What makes us stand out is our unwavering commitment to quality and community. We don't just serve drinks; we cultivate relationships, source our beans directly from sustainable farms, and maintain a zero-waste policy in our kitchens.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-brew-secondary/20 p-8 rounded-xl border border-brew-secondary">
+                <h2 class="text-2xl font-bold mb-4">Our Mission</h2>
+                <p>To fuel our community with exceptional, ethically sourced coffee while providing a welcoming space that fosters creativity, connection, and comfort.</p>
+            </div>
+            <div class="bg-brew-accent/20 p-8 rounded-xl border border-brew-accent">
+                <h2 class="text-2xl font-bold mb-4">Our Vision</h2>
+                <p>To be the premier destination for coffee lovers, recognized globally for our sustainable practices, community impact, and uncompromising quality.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-brew-primary text-brew-secondary text-center py-6 mt-auto">
+        <p>&copy; 2026 The Brew Coffee Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

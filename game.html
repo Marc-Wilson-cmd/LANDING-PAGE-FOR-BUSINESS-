@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brew | Barista Rush</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brew: { primary: '#5b4b43', secondary: '#d6ba99', accent: '#c6b572', bg: '#e5e5e5' } } } } }
+    </script>
+    <style>
+        /* Small custom CSS just for drag-and-drop visuals */
+        .dragging { opacity: 0.5; }
+        .drag-over { background-color: #d6ba99; border-color: #5b4b43; }
+    </style>
+</head>
+<body class="bg-brew-bg text-brew-primary font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-brew-primary text-brew-secondary p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="https://excess-amethyst-ws9ecllpbo.edgeone.app/Untitled%20design.png" alt="The Brew Logo" class="h-12 w-12 object-contain bg-white rounded-full p-1">
+                <span class="text-2xl font-bold tracking-wider text-brew-accent">The Brew</span>
+            </a>
+            <ul class="flex gap-6 font-semibold">
+                <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                <li><a href="faq.html" class="hover:text-white transition">FAQ</a></li>
+                <li><a href="game.html" class="hover:text-white transition border-b-2 border-brew-accent">Play Game</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 flex-grow text-center">
+        <h1 class="text-4xl font-bold mb-2">Barista Rush!</h1>
+        <p class="mb-8 text-lg">Drag and drop the correct ingredients to make the customer's order. You have 15 seconds!</p>
+
+        <div class="max-w-2xl mx-auto bg-white p-6 rounded-xl shadow-xl border-4 border-brew-primary">
+            
+            <div class="flex justify-between items-center mb-6 font-bold text-xl">
+                <div>Time: <span id="timer" class="text-red-600">15</span>s</div>
+                <div>Score: <span id="score" class="text-green-600">0</span></div>
+            </div>
+
+            <div class="bg-brew-secondary/30 p-4 rounded-lg mb-6">
+                <h2 class="text-2xl font-bold text-brew-primary" id="order-display">Press Start to Play!</h2>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8 mb-6">
+                <div>
+                    <h3 class="font-bold mb-4">Ingredients</h3>
+                    <div class="flex flex-col gap-3 items-center">
+                        <div draggable="true" data-ingredient="Beans" class="draggable bg-brew-primary text-white py-2 px-6 rounded cursor-grab active:cursor-grabbing w-32 font-bold shadow">☕ Beans</div>
+                        <div draggable="true" data-ingredient="Milk" class="draggable bg-white border-2 border-gray-300 text-gray-800 py-2 px-6 rounded cursor-grab active:cursor-grabbing w-32 font-bold shadow">🥛 Milk</div>
+                        <div draggable="true" data-ingredient="Syrup" class="draggable bg-brew-accent text-brew-primary py-2 px-6 rounded cursor-grab active:cursor-grabbing w-32 font-bold shadow">🍯 Syrup</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col">
+                    <h3 class="font-bold mb-4">Cup (Drop Here)</h3>
+                    <div id="drop-zone" class="border-4 border-dashed border-brew-secondary rounded-lg h-36 flex items-center justify-center text-gray-500 font-bold transition-all bg-gray-50">
+                        Drag items here
+                    </div>
+                    <div id="mix-display" class="mt-4 text-sm font-semibold h-6 text-brew-primary">Cup is empty</div>
+                </div>
+            </div>
+
+            <button id="start-btn" class="bg-brew-primary text-white font-bold py-3 px-8 rounded-full hover:bg-brew-accent hover:text-brew-primary transition shadow-lg w-full text-xl">
+                Start Game
+            </button>
+        </div>
+    </main>
+
+    <footer class="bg-brew-primary text-brew-secondary text-center py-6 mt-auto">
+        <p>&copy; 2026 The Brew Coffee Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

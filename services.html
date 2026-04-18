@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brew | Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brew: { primary: '#5b4b43', secondary: '#d6ba99', accent: '#c6b572', bg: '#e5e5e5' } } } } }
+    </script>
+</head>
+<body class="bg-brew-bg text-brew-primary font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-brew-primary text-brew-secondary p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="https://excess-amethyst-ws9ecllpbo.edgeone.app/Untitled%20design.png" alt="The Brew Logo" class="h-12 w-12 object-contain bg-white rounded-full p-1">
+                <span class="text-2xl font-bold tracking-wider text-brew-accent">The Brew</span>
+            </a>
+            <ul class="flex gap-6 font-semibold">
+                <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                <li><a href="services.html" class="hover:text-white transition border-b-2 border-brew-accent">Services</a></li>
+                <li><a href="faq.html" class="hover:text-white transition">FAQ</a></li>
+                <li><a href="game.html" class="hover:text-white transition">Play Game</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-12 flex-grow">
+        <h1 class="text-4xl font-bold text-center mb-12">What We Offer</h1>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <img src="https://rolling-azure-dufa6uh6k5.edgeone.app/Gemini_Generated_Image_6kyc2z6kyc2z6kyc.png" class="w-full h-40 object-cover" alt="">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Artisanal Espresso Bar</h3>
+                    <p class="text-sm">From classic Americanos to our signature spiced lattes, all handcrafted by trained baristas.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <img src="https://shaky-cyan-3p9qopqnl6.edgeone.app/fresh-baked-pastries-close-up-bakery-showcase_83055-1118.jpeg" class="w-full h-40 object-cover" alt="">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Fresh Pastries</h3>
+                    <p class="text-sm">Baked fresh every morning. Enjoy our selection of croissants, muffins, and gluten-free treats.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <img src="https://fine-tomato-ryaipx9y1r.edgeone.app/Gemini_Generated_Image_r4dfnjr4dfnjr4df.png" class="w-full h-40 object-cover" alt="">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Dine-In Lounge</h3>
+                    <p class="text-sm">Relax in our cozy seating area equipped with high-speed Wi-Fi, plenty of outlets, and good vibes.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <img src="https://conceptual-red-auzllaxdln.edgeone.app/Gemini_Generated_Image_1yfnrp1yfnrp1yfn.png" class="w-full h-40 object-cover" alt="">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Quick Takeaway</h3>
+                    <p class="text-sm">In a rush? Order ahead or grab a quick cup to-go in our 100% compostable cups.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-brew-primary text-brew-secondary text-center py-6 mt-auto">
+        <p>&copy; 2026 The Brew Coffee Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

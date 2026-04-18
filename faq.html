@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brew | FAQ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brew: { primary: '#5b4b43', secondary: '#d6ba99', accent: '#c6b572', bg: '#e5e5e5' } } } } }
+    </script>
+</head>
+<body class="bg-brew-bg text-brew-primary font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-brew-primary text-brew-secondary p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="https://excess-amethyst-ws9ecllpbo.edgeone.app/Untitled%20design.png" alt="The Brew Logo" class="h-12 w-12 object-contain bg-white rounded-full p-1">
+                <span class="text-2xl font-bold tracking-wider text-brew-accent">The Brew</span>
+            </a>
+            <ul class="flex gap-6 font-semibold">
+                <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                <li><a href="faq.html" class="hover:text-white transition border-b-2 border-brew-accent">FAQ</a></li>
+                <li><a href="game.html" class="hover:text-white transition">Play Game</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-12 flex-grow max-w-3xl">
+        <h1 class="text-4xl font-bold text-center mb-10">Frequently Asked Questions</h1>
+        
+        <div class="space-y-6">
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-bold text-brew-primary mb-2">Do you offer dairy-free or vegan options?</h3>
+                <p>Absolutely! We offer oat, almond, and soy milk alternatives for all our drinks. We also carry a daily rotation of vegan pastries.</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-bold text-brew-primary mb-2">Is there Wi-Fi available for customers?</h3>
+                <p>Yes, we provide free, high-speed Wi-Fi for all our guests. Just ask your barista for the daily password!</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-bold text-brew-primary mb-2">What are your opening hours?</h3>
+                <p>We are open Monday through Friday from 6:30 AM to 7:00 PM, and on weekends from 8:00 AM to 6:00 PM.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow">
+                <h3 class="text-xl font-bold text-brew-primary mb-2">Do you sell your coffee beans?</h3>
+                <p>Yes! You can purchase our house blend and rotating single-origin beans in 12oz bags right at the counter.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-brew-primary text-brew-secondary text-center py-6 mt-auto">
+        <p>&copy; 2026 The Brew Coffee Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

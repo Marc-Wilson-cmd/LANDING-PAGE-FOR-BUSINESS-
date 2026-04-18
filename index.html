@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brew | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { brew: { primary: '#5b4b43', secondary: '#d6ba99', accent: '#c6b572', bg: '#e5e5e5' } }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brew-bg text-brew-primary font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-brew-primary text-brew-secondary p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="https://excess-amethyst-ws9ecllpbo.edgeone.app/Untitled%20design.png" alt="The Brew Logo" class="h-12 w-12 object-contain bg-white rounded-full p-1">
+                <span class="text-2xl font-bold tracking-wider text-brew-accent">The Brew</span>
+            </a>
+            <ul class="flex gap-6 font-semibold">
+                <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                <li><a href="faq.html" class="hover:text-white transition">FAQ</a></li>
+                <li><a href="game.html" class="hover:text-white transition border-b-2 border-brew-accent">Play Game</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="text-center py-20 bg-brew-secondary/30">
+        <div class="container mx-auto px-4">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4">Brewing Moments, One Cup at a Time</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Welcome to The Brew, your neighborhood haven for artisanal coffee, fresh pastries, and a cozy atmosphere designed to help you unwind and connect.</p>
+            <a href="services.html" class="bg-brew-accent text-brew-primary font-bold py-3 px-8 rounded-full hover:bg-brew-primary hover:text-brew-accent transition shadow-lg">Explore Our Menu</a>
+        </div>
+    </header>
+
+    <section class="py-16 container mx-auto px-4 flex-grow">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                <img src="https://orthodox-blush-gltyt1zhfk.edgeone.app/buying_specialty_coffee_beans_d2eba0fd-6873-403f-89e8-1dd956e76bde.jpg" alt="Premium Beans Placeholder" class="w-full h-48 object-cover rounded mb-4">
+                <h3 class="text-2xl font-bold mb-2">Premium Beans</h3>
+                <p>Ethically sourced and locally roasted to ensure every sip is perfection.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                <img src="https://fine-tomato-ryaipx9y1r.edgeone.app/Gemini_Generated_Image_r4dfnjr4dfnjr4df.png" alt="Ambiance Placeholder" class="w-full h-48 object-cover rounded mb-4">
+                <h3 class="text-2xl font-bold mb-2">Cozy Ambiance</h3>
+                <p>A welcoming space equipped with fast Wi-Fi and comfortable seating.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                <img src="https://necessary-coral-kq5yxz9rly.edgeone.app/female-barista-making-a-cup-of-coffee_Jacob-Lund_Shutterstock.jpg" alt="Baristas Placeholder" class="w-full h-48 object-cover rounded mb-4">
+                <h3 class="text-2xl font-bold mb-2">Expert Baristas</h3>
+                <p>Passionate craftsmen dedicated to pouring the perfect latte art.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brew-primary text-brew-secondary text-center py-6 mt-auto">
+        <p>&copy; 2026 The Brew Coffee Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
